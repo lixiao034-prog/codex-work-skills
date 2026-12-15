@@ -1,0 +1,6 @@
+interface:
+  display_name: "翻供应商图册"
+  short_description: "归档发来的供应商资料，按产品或货号查本地图册并定位原页"
+
+policy:
+  allow_implicit_invocation: true

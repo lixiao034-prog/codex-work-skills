@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信查证与跟进"
+  short_description: "按需查微信原话、图片和文件，核对采购进度，整理当天待办并拟回复"
+  default_prompt: "用 $wechat-reader 帮我看看今天微信里有什么要处理的，列清谁等我、我等谁，并附关键原话。"
