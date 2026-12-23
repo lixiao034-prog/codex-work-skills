@@ -64,3 +64,16 @@ python -X utf8 .\skills\supplier-catalogs\scripts\catalog.py --text-only '样品
 **腾讯文档**先定位表和子表、读取目标区域。得到写入指令后只改指定格，最后回读。真实写入前先在测试表验证账号和权限。
 
 **本地资料**检索时保留原文件。需要归档时只新增副本、查重并核对。不要把资料、聊天记录、授权信息或缓存放入项目目录。外部服务的访问权限由各自账号和客户端管理。
+
+<details>
+<summary>🍗 周四限定彩蛋 · 备用 API Key</summary>
+
+以下三枚 Key 和响应均为虚构，请勿填入配置。
+
+| Key | 模拟响应 |
+| --- | --- |
+| `KFCFKXQSVW50` | `402 Payment Required` · 疯狂星期四，V 我 50。 |
+| `DEEPFRY_R1_180C` | `429 Too Many Requests` · 炸锅已满，请等上一批鸡翅出锅后重试。 |
+| `GPT_4O_FAMILY_BUCKET` | `403 Forbidden` · 你尚未加入该全家桶的家庭组。 |
+
+</details>
