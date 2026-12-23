@@ -1,16 +1,28 @@
 # Codex 工作技能集
 
-三个可以独立安装的中文技能。用一句话从聊天里查出处、给腾讯文档填表，或在本地目录里找产品。主要面向 Windows 上的 Codex 用户。
+这三个中文技能可以独立安装。你可以在 Windows 上用 Codex 查询微信聊天记录、填写腾讯文档表格，或从本地供应商 PDF 图册里查找产品。
+
+**Codex Skills for Windows** — Search WeChat chat history through an authorized read-only MCP service, update and verify Tencent Docs spreadsheets, or find products and page numbers in local PDF catalogs. Install only the skills you need.
 
 | 技能 | 可以这样问 | 使用条件 |
 | --- | --- | --- |
-| [微信查证与跟进](skills/wechat-reader/SKILL.md) | 帮我看看今天微信里哪些事等我处理，哪些事在等对方。 | [已授权的只读微信 MCP](docs/wechat.md) |
+| [微信聊天记录查询与跟进](skills/wechat-reader/SKILL.md) | 看看今天微信里哪些事等我处理，哪些在等对方回复。每件事附上最后一条相关消息。 | [已授权的只读微信 MCP](docs/wechat.md) |
 | [腾讯文档填表](skills/tencent-docs-sheet/SKILL.md) | 在测试表里查重，确认没有这条记录后再追加，读回给我看。 | [腾讯文档 MCP 和相应的表格权限](docs/tencent-docs.md) |
 | [供应商图册检索](skills/supplier-catalogs/SKILL.md) | 找有透明样品瓶和配套瓶盖的厂家，给我货号和 PDF 页码。 | 本地 PDF、Python 和 PyMuPDF。扫描件识别需要 Windows OCR |
 
+## 用微信聊天记录核对报价
+
+> 帮我查上周微信里那批样品瓶的报价。对方后来改过单价或交期吗？把每次变更的时间和原话列出来，标明哪些条件还没确认。
+
+`wechat-reader` 可以按联系人、群聊和时间查找历史消息，核对后续更正，整理待办，也能定位相关图片和附件。需要回复时，它只生成草稿。
+
+**使用前请先[检查微信 MCP 连接](docs/wechat.md)。** 微信读取服务和聊天索引需自行准备。查询结果受索引同步时间限制，图片和附件能否取回取决于服务和本地缓存。相关消息和图片可能进入模型上下文。
+
+The [WeChat skill](skills/wechat-reader/SKILL.md) can trace price changes back to the original messages, summarize pending tasks and draft replies without sending them. It requires a [separate read-only MCP service](docs/wechat.md) and a chat index.
+
 ## 快速安装
 
-在可信的本地目录克隆仓库。以下 PowerShell 命令按 [Codex 技能目录说明](https://developers.openai.com/codex/skills/) 将技能放入用户目录。只想装一个时，保留 `$names` 中对应的名字即可。
+在可信的本地目录克隆仓库。以下 PowerShell 命令按 [Codex 技能目录说明](https://developers.openai.com/codex/skills/) 将技能放入用户目录。如果只想查微信，把下方 `$names` 那一行改为 `$names = @('wechat-reader')`。
 
 ```powershell
 git clone https://github.com/lixiao034-prog/codex-work-skills.git
