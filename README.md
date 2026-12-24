@@ -77,3 +77,15 @@ python -X utf8 .\skills\supplier-catalogs\scripts\catalog.py --text-only '样品
 | `GPT_4O_FAMILY_BUCKET` | `403 Forbidden` · 你尚未加入该全家桶的家庭组。 |
 
 </details>
+
+## 致谢
+
+感谢 [@stkoecn](https://github.com/stkoecn) 开源 [im-mcp](https://github.com/stkoecn/im-mcp)，让我们能在本机以只读方式检索微信聊天记录。
+
+拿核对报价来说，`im-mcp` 帮我们找到相关消息，[`wechat-reader`](skills/wechat-reader/SKILL.md) 再引导 Codex 对照前后几次报价，列出每次变更的时间和原话。
+
+`im-mcp` 让我们少走了很多弯路。希望这三个技能也能帮你省些时间，做出适合自己工作的工具。
+
+## 许可证
+
+本仓库的技能、脚本和文档采用 [MIT 许可证](LICENSE)。外部依赖遵循各自的许可条款。
